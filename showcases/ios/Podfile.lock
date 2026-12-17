@@ -42,15 +42,16 @@ PODS:
   - hermes-engine (0.74.5):
     - hermes-engine/Pre-built (= 0.74.5)
   - hermes-engine/Pre-built (0.74.5)
-  - IMGLYApparelEditor (1.77.0):
-    - IMGLYEditor (= 1.77.0)
-  - IMGLYCamera (1.77.0):
-    - IMGLYCoreUI (= 1.77.0)
-  - IMGLYCameraModule (1.77.0):
+  - IMGLYApparelEditor (1.89.0-rc.1):
+    - IMGLYEditor (= 1.89.0-rc.1)
+  - IMGLYCamera (1.89.0-rc.1):
+    - IMGLYCoreUI (= 1.89.0-rc.1)
+  - IMGLYCameraModule (1.89.0-rc.1):
     - DoubleConversion
     - glog
     - hermes-engine
-    - IMGLYCamera (= 1.77.0)
+    - IMGLYCamera (= 1.89.0-rc.1)
+    - IMGLYTraits (= 1.89.0-rc.1)
     - RCT-Folly (= 2024.01.01.00)
     - RCTRequired
     - RCTTypeSafety
@@ -68,21 +69,22 @@ PODS:
     - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - Yoga
-  - IMGLYCore (1.77.0):
-    - IMGLYEngine (= 1.77.0)
-  - IMGLYCoreUI (1.77.0):
-    - IMGLYCore (= 1.77.0)
+  - IMGLYCore (1.89.0-rc.1):
+    - IMGLYEngine (= 1.89.0-rc.1)
+  - IMGLYCoreUI (1.89.0-rc.1):
+    - IMGLYCore (= 1.89.0-rc.1)
     - Kingfisher (>= 7.10.0)
     - SwiftUIIntrospect (~> 1.1.2)
-  - IMGLYDesignEditor (1.77.0):
-    - IMGLYEditor (= 1.77.0)
-  - IMGLYEditor (1.77.0):
-    - IMGLYCamera (= 1.77.0)
-  - IMGLYEditorModule (1.77.0):
+  - IMGLYDesignEditor (1.89.0-rc.1):
+    - IMGLYEditor (= 1.89.0-rc.1)
+  - IMGLYEditor (1.89.0-rc.1):
+    - IMGLYCamera (= 1.89.0-rc.1)
+  - IMGLYEditorModule (1.89.0-rc.1):
     - DoubleConversion
     - glog
     - hermes-engine
-    - IMGLYUI (= 1.77.0)
+    - IMGLYTraits (= 1.89.0-rc.1)
+    - IMGLYUI/All (= 1.89.0-rc.1)
     - RCT-Folly (= 2024.01.01.00)
     - RCTRequired
     - RCTTypeSafety
@@ -100,14 +102,88 @@ PODS:
     - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - Yoga
-  - IMGLYEngine (1.77.0)
-  - IMGLYPhotoEditor (1.77.0):
-    - IMGLYEditor (= 1.77.0)
-  - IMGLYPostcardEditor (1.77.0):
-    - IMGLYEditor (= 1.77.0)
-  - IMGLYUI (1.77.0):
-    - IMGLYUI/All (= 1.77.0)
-  - IMGLYUI/All (1.77.0):
+  - IMGLYEngine (1.89.0-rc.1)
+  - IMGLYPhotoEditor (1.89.0-rc.1):
+    - IMGLYEditor (= 1.89.0-rc.1)
+  - IMGLYPluginBackgroundRemoval (1.89.0-rc.1):
+    - IMGLYPluginBackgroundRemovalCore (= 1.89.0-rc.1)
+    - IMGLYPluginBackgroundRemovalONNX (= 1.89.0-rc.1)
+    - IMGLYPluginBackgroundRemovalVision (= 1.89.0-rc.1)
+  - IMGLYPluginBackgroundRemovalCore (1.89.0-rc.1):
+    - IMGLYUI/All (= 1.89.0-rc.1)
+  - IMGLYPluginBackgroundRemovalONNX (1.89.0-rc.1):
+    - IMGLYPluginBackgroundRemovalCore (= 1.89.0-rc.1)
+    - onnxruntime-objc (= 1.24.2)
+  - IMGLYPluginBackgroundRemovalVision (1.89.0-rc.1):
+    - IMGLYPluginBackgroundRemovalCore (= 1.89.0-rc.1)
+  - IMGLYPluginVoiceIsolation (1.89.0-rc.1):
+    - IMGLYPluginVoiceIsolationCore (= 1.89.0-rc.1)
+    - IMGLYPluginVoiceIsolationONNX (= 1.89.0-rc.1)
+  - IMGLYPluginVoiceIsolationCore (1.89.0-rc.1):
+    - IMGLYUI/All (= 1.89.0-rc.1)
+  - IMGLYPluginVoiceIsolationONNX (1.89.0-rc.1):
+    - IMGLYPluginVoiceIsolationCore (= 1.89.0-rc.1)
+    - onnxruntime-objc (= 1.24.2)
+  - IMGLYPostcardEditor (1.89.0-rc.1):
+    - IMGLYEditor (= 1.89.0-rc.1)
+  - IMGLYTraits (1.89.0-rc.1):
+    - IMGLYTraits/image_avif_encode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_dib_decode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_dib_encode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_exr_decode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_exr_encode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_ico_decode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_jxl_decode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_jxl_encode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_netpbm_decode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_netpbm_encode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_pfm_decode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_qoi_decode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_qoi_encode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_radiance_decode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_raw_decode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_tga_decode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_tiff_decode (= 1.89.0-rc.1)
+    - IMGLYTraits/image_tiff_encode (= 1.89.0-rc.1)
+  - IMGLYTraits/Core (1.89.0-rc.1):
+    - IMGLYEngine (= 1.89.0-rc.1)
+  - IMGLYTraits/image_avif_encode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_dib_decode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_dib_encode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_exr_decode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_exr_encode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_ico_decode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_jxl_decode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_jxl_encode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_netpbm_decode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_netpbm_encode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_pfm_decode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_qoi_decode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_qoi_encode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_radiance_decode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_raw_decode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_tga_decode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_tiff_decode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_tiff_encode (1.89.0-rc.1):
+    - IMGLYTraits/Core
+  - IMGLYUI/All (1.89.0-rc.1):
     - IMGLYUI/ApparelEditor
     - IMGLYUI/Camera
     - IMGLYUI/Core
@@ -117,27 +193,30 @@ PODS:
     - IMGLYUI/PhotoEditor
     - IMGLYUI/PostcardEditor
     - IMGLYUI/VideoEditor
-  - IMGLYUI/ApparelEditor (1.77.0):
-    - IMGLYApparelEditor (= 1.77.0)
-  - IMGLYUI/Camera (1.77.0):
-    - IMGLYCamera (= 1.77.0)
-  - IMGLYUI/Core (1.77.0):
-    - IMGLYCore (= 1.77.0)
-  - IMGLYUI/CoreUI (1.77.0):
-    - IMGLYCoreUI (= 1.77.0)
-  - IMGLYUI/DesignEditor (1.77.0):
-    - IMGLYDesignEditor (= 1.77.0)
-  - IMGLYUI/Editor (1.77.0):
-    - IMGLYEditor (= 1.77.0)
-  - IMGLYUI/PhotoEditor (1.77.0):
-    - IMGLYPhotoEditor (= 1.77.0)
-  - IMGLYUI/PostcardEditor (1.77.0):
-    - IMGLYPostcardEditor (= 1.77.0)
-  - IMGLYUI/VideoEditor (1.77.0):
-    - IMGLYVideoEditor (= 1.77.0)
-  - IMGLYVideoEditor (1.77.0):
-    - IMGLYEditor (= 1.77.0)
-  - Kingfisher (8.10.0)
+  - IMGLYUI/ApparelEditor (1.89.0-rc.1):
+    - IMGLYApparelEditor (= 1.89.0-rc.1)
+  - IMGLYUI/Camera (1.89.0-rc.1):
+    - IMGLYCamera (= 1.89.0-rc.1)
+  - IMGLYUI/Core (1.89.0-rc.1):
+    - IMGLYCore (= 1.89.0-rc.1)
+  - IMGLYUI/CoreUI (1.89.0-rc.1):
+    - IMGLYCoreUI (= 1.89.0-rc.1)
+  - IMGLYUI/DesignEditor (1.89.0-rc.1):
+    - IMGLYDesignEditor (= 1.89.0-rc.1)
+  - IMGLYUI/Editor (1.89.0-rc.1):
+    - IMGLYEditor (= 1.89.0-rc.1)
+  - IMGLYUI/PhotoEditor (1.89.0-rc.1):
+    - IMGLYPhotoEditor (= 1.89.0-rc.1)
+  - IMGLYUI/PostcardEditor (1.89.0-rc.1):
+    - IMGLYPostcardEditor (= 1.89.0-rc.1)
+  - IMGLYUI/VideoEditor (1.89.0-rc.1):
+    - IMGLYVideoEditor (= 1.89.0-rc.1)
+  - IMGLYVideoEditor (1.89.0-rc.1):
+    - IMGLYEditor (= 1.89.0-rc.1)
+  - Kingfisher (8.16.0)
+  - onnxruntime-c (1.24.2)
+  - onnxruntime-objc (1.24.2):
+    - onnxruntime-c (= 1.24.2)
   - RCT-Folly (2024.01.01.00):
     - boost
     - DoubleConversion
@@ -1317,6 +1396,8 @@ DEPENDENCIES:
   - hermes-engine (from `../node_modules/react-native/sdks/hermes-engine/hermes-engine.podspec`)
   - "IMGLYCameraModule (from `../node_modules/@imgly/camera-react-native`)"
   - "IMGLYEditorModule (from `../node_modules/@imgly/editor-react-native`)"
+  - IMGLYPluginBackgroundRemoval (= 1.89.0-rc.1)
+  - IMGLYPluginVoiceIsolation (= 1.89.0-rc.1)
   - RCT-Folly (from `../node_modules/react-native/third-party-podspecs/RCT-Folly.podspec`)
   - RCT-Folly/Fabric (from `../node_modules/react-native/third-party-podspecs/RCT-Folly.podspec`)
   - RCTDeprecation (from `../node_modules/react-native/ReactApple/Libraries/RCTFoundation/RCTDeprecation`)
@@ -1370,7 +1451,7 @@ DEPENDENCIES:
   - Yoga (from `../node_modules/react-native/ReactCommon/yoga`)
 
 SPEC REPOS:
-  trunk:
+  https://github.com/imgly/cesdk-specs.git:
     - IMGLYApparelEditor
     - IMGLYCamera
     - IMGLYCore
@@ -1379,9 +1460,20 @@ SPEC REPOS:
     - IMGLYEditor
     - IMGLYEngine
     - IMGLYPhotoEditor
+    - IMGLYPluginBackgroundRemoval
+    - IMGLYPluginBackgroundRemovalCore
+    - IMGLYPluginBackgroundRemovalONNX
+    - IMGLYPluginBackgroundRemovalVision
+    - IMGLYPluginVoiceIsolation
+    - IMGLYPluginVoiceIsolationCore
+    - IMGLYPluginVoiceIsolationONNX
     - IMGLYPostcardEditor
+    - IMGLYTraits
     - IMGLYUI
     - IMGLYVideoEditor
+    - onnxruntime-c
+    - onnxruntime-objc
+  trunk:
     - Kingfisher
     - SocketRocket
     - SwiftUIIntrospect
@@ -1531,20 +1623,30 @@ SPEC CHECKSUMS:
   fmt: 4c2741a687cc09f0634a2e2c72a838b99f1ff120
   glog: fdfdfe5479092de0c4bdbebedd9056951f092c4f
   hermes-engine: 8c1577f3fdb849cbe7729c2e7b5abc4b845e88f8
-  IMGLYApparelEditor: 6107545679661f5ef895a453d1f925cbf2ffa57b
-  IMGLYCamera: bd2659d79683dc947e8d10da43da55974eaa1581
-  IMGLYCameraModule: 662467a1aa068684d4d5c577976a4f33207a621e
-  IMGLYCore: 462e5d091a0caed7896fb0c6d9cf72c3117bfadf
-  IMGLYCoreUI: 29868867763dad79a76929f1c115445c0132413a
-  IMGLYDesignEditor: 597b335605c2dd84c57036889c2b8b2c8f7ff0bf
-  IMGLYEditor: 4998945111329f78561bfcf702a4ddf31609438e
-  IMGLYEditorModule: 24e7bfcdea660d7c92a0f887e659923e1611ec43
-  IMGLYEngine: f6ae666978940d36ec24473f8078e3e4d9212fbd
-  IMGLYPhotoEditor: c90134dcf757bb2e02f74d38690cf453ca9b8e82
-  IMGLYPostcardEditor: 7d5cd372571ee4051dc7984f7e148e037b7d889f
-  IMGLYUI: 176e9a900cf31d74f21a5b3fea5b12ec8a931638
-  IMGLYVideoEditor: 5d17303b82cb55220e9bfc4aecbcc60cda342edf
-  Kingfisher: db468f911dd666c9134dcbeec4db8bed52e4132d
+  IMGLYApparelEditor: c5ab71d53e09acf48545b904e91533bc83f961ad
+  IMGLYCamera: 30c0cd92027d2bddb40cf9a6de2e34d6c636e995
+  IMGLYCameraModule: 0c918b5226f7e2aaa025524bc1d2ed600d6bbb6c
+  IMGLYCore: 56011ad0cace7d32978cfc2572cbc875df3f4021
+  IMGLYCoreUI: f55146308574ca5c9aab46f9ef5821f155c66c2a
+  IMGLYDesignEditor: 99e33fb9d666752cc6341eb6e20660f04f827335
+  IMGLYEditor: 19a597b7d9e8d10b8ba65b1a23ccb413148206a7
+  IMGLYEditorModule: 9d1c4df3ba12c16dc4f4e5f25ef81d6987c930a8
+  IMGLYEngine: c9251ed252c85934a84aaf8e8382ea816f37608b
+  IMGLYPhotoEditor: 5e44f81b436f8e307b300e047d5b65c978ff911e
+  IMGLYPluginBackgroundRemoval: bf1b64b05360f298d51413931c2767f69d062a8c
+  IMGLYPluginBackgroundRemovalCore: 7565734bcd8b2cdfa9d7f1ad9aae7de191c7edf4
+  IMGLYPluginBackgroundRemovalONNX: 3366cba485de2a821b71e5b3194f014e0321080a
+  IMGLYPluginBackgroundRemovalVision: bab376c1d98dd062136881b60bba06aae51dd40d
+  IMGLYPluginVoiceIsolation: d5674a81c5b8df001f3b3b535d41565626b14e50
+  IMGLYPluginVoiceIsolationCore: eed27be7583b8eaa6813b37d49fbc2bee9dfa7e3
+  IMGLYPluginVoiceIsolationONNX: ca4fa436889eb71444677b4740e667325ac8b5e6
+  IMGLYPostcardEditor: 58c4a5722dfbf42ef575c694fc2b3b075400ad8c
+  IMGLYTraits: 22b32fb9e751b2e5da38bb86d042e5f2d1bcad75
+  IMGLYUI: cf64c17b5a5e8f05e8f8e3cdff7ed6d8a103391c
+  IMGLYVideoEditor: c6e64fd7f217cb5a01b68db3c250a026fbb6b759
+  Kingfisher: b329a33a08cbdc616d53629d08b4eef8eacd865a
+  onnxruntime-c: 359dc0a9920b37d27ced47990f6c88f718f3bc51
+  onnxruntime-objc: e7d63c138e0faffece83c32370df01f0d43b222f
   RCT-Folly: 5dc73daec3476616d19e8a53f0156176f7b55461
   RCTDeprecation: 3afceddffa65aee666dafd6f0116f1d975db1584
   RCTRequired: ec1239bc9d8bf63e10fb92bd8b26171a9258e0c1
@@ -1597,6 +1699,6 @@ SPEC CHECKSUMS:
   SwiftUIIntrospect: 434b406dc6f5e30744bb6e180f90343f6a8eba8c
   Yoga: 33622183a85805e12703cd618b2c16bfd18bfffb
 
-PODFILE CHECKSUM: cc860b8a2b55d0b3cd44e6b5a5fb1739b4667b50
+PODFILE CHECKSUM: dfdeecfc05649f0a3b7318fc073e33bf2c4b4487
 
-COCOAPODS: 1.16.2
+COCOAPODS: 1.17.0
